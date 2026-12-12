@@ -86,6 +86,10 @@ neoForge {
 
         configureEach {
             systemProperty("forge.logging.markers", "REGISTRIES")
+            // YACL still declares its icon through the deprecated logoFile, and NeoForge opens a warning screen
+            // over that on every development launch. Players never get it, since the check is skipped outside
+            // development. Can go once YACL switches: https://github.com/isXander/YetAnotherConfigLib/issues/376
+            systemProperty("neoforge.warnings.logofile.hide", "true")
             logLevel = org.slf4j.event.Level.DEBUG
         }
     }
