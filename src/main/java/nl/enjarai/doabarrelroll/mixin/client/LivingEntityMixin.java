@@ -2,7 +2,6 @@ package nl.enjarai.doabarrelroll.mixin.client;
 
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
@@ -57,7 +56,8 @@ public abstract class LivingEntityMixin extends Entity {
         throttleSign = ThrustEvents.modifyThrustInput(throttleSign);
 
         if (ModConfig.INSTANCE.getThrustParticles()) {
-            int particleDensity = (int) Mth.clamp(throttleSign * 10, 0, 10);
+            // Java's own clamp, since 26.4 removed the one in Mth
+            int particleDensity = (int) Math.clamp(throttleSign * 10, 0, 10);
             if (throttleSign > 0.1 && level().getGameTime() % (11 - particleDensity) == 0) {
                 var pPos = position().add(velocity.scale(0.5).reverse());
                 level().addParticle(

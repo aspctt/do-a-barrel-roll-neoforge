@@ -1,7 +1,10 @@
 package nl.enjarai.doabarrelroll.render;
 
 import net.minecraft.client.Minecraft;
+//? if <26.4 {
 import net.minecraft.client.gui.components.debug.DebugEntryPosition;
+//?} else
+//import net.minecraft.client.gui.components.debug.DebugGroups;
 import net.minecraft.client.gui.components.debug.DebugScreenDisplayer;
 import net.minecraft.client.gui.components.debug.DebugScreenEntry;
 import net.minecraft.world.level.Level;
@@ -9,6 +12,7 @@ import net.minecraft.world.level.chunk.LevelChunk;
 import nl.enjarai.doabarrelroll.api.RollEntity;
 import org.jetbrains.annotations.Nullable;
 
+//? if <26.4
 import java.util.Locale;
 
 /**
@@ -30,6 +34,10 @@ public class RollDebugEntry implements DebugScreenEntry {
         if (cameraEntity == null) return;
 
         float roll = ((RollEntity) cameraEntity).doABarrelRoll$getRoll();
+        // 26.4 lays the screen out as named facts with highlighted values, which a plain line would miss
+        //? if <26.4 {
         displayer.addToGroup(DebugEntryPosition.GROUP, String.format(Locale.ROOT, "Roll: %.1f", roll));
+        //?} else
+        //displayer.addFactToGroup(DebugGroups.POSITION, "Roll", fact -> fact.formattedValue("%.1f", roll));
     }
 }

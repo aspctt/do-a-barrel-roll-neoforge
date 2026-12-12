@@ -1,7 +1,7 @@
 # <p align=center style="text-align: center;"> <img alt="Banner" src="https://cdn.jsdelivr.net/gh/aspctt/do-a-barrel-roll-neoforge@main/assets/banner.png"> </p>
 
 <p align="center" style="text-align: center;">
-	<img alt="Available for" src="https://img.shields.io/badge/Available_for-1.21.1_--_26.3-blue">
+	<img alt="Available for" src="https://img.shields.io/badge/Available_for-1.21.1_--_26.4-blue">
 	<img alt="Requires" src="https://img.shields.io/badge/Requires-Nothing-brightgreen">
 	<img alt="License" src="https://img.shields.io/badge/License-GPL--3.0--only-red">
 </p>
@@ -62,6 +62,7 @@ Drop the jar for your Minecraft version into your `mods` folder. Nothing else is
 | 26.1, 26.1.1, 26.1.2 | 26.1.0.19-beta or newer | 3.9.5 or newer |
 | 26.2 | 26.2.0.76 or newer | 3.9.5 or newer |
 | 26.3 | 26.3.0.12-beta or newer | 3.9.7 or newer |
+| 26.4 | 26.4.0.21-beta or newer | 3.9.12 or newer |
 
 The 26.1 jar covers 26.1, 26.1.1 and 26.1.2.
 

@@ -46,7 +46,7 @@ jobs:
 
       # One jar per target, but a target accepts older NeoForge builds than it compiles against, and 26.1
       # accepts older Minecraft too. Each is checked at the oldest build its metadata lets it load on.
-      # 1.21.11 and 26.3 start at the build they compile against, which the step above already covers.
+      # 1.21.11, 26.3 and 26.4 start at the build they compile against, which the step above already covers.
       - name: Check each jar at the oldest build it accepts
         run: |
           check() {

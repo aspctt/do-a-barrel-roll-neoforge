@@ -55,6 +55,22 @@ stonecutter parameters {
             // are unchanged, so existing bindings carry over.
             replace("InputConstants.Type.KEYSYM", "InputConstants.Type.KEYBOARD")
         }
+
+        string(current.parsed >= "26.4") {
+            // NeoForge renamed its GUI layers to HUD layers, after the vanilla Hud class they draw. The events
+            // also dropped getPartialTick(), which is handled inline where they are used.
+            replace("import net.neoforged.neoforge.client.event.RenderGuiEvent;", "import net.neoforged.neoforge.client.event.RenderHudEvent;")
+            replace("import net.neoforged.neoforge.client.event.RenderGuiLayerEvent;", "import net.neoforged.neoforge.client.event.RenderHudLayerEvent;")
+            replace("import net.neoforged.neoforge.client.gui.VanillaGuiLayers;", "import net.neoforged.neoforge.client.gui.VanillaHudLayers;")
+            replace("RenderGuiEvent.", "RenderHudEvent.")
+            replace("RenderGuiLayerEvent.", "RenderHudLayerEvent.")
+            replace("VanillaGuiLayers.", "VanillaHudLayers.")
+
+            // GUI drawing takes a GuiPipeline of its own rather than a render pipeline. Both constants the mod
+            // draws with kept their names, minus the GUI_ prefix.
+            replace("import net.minecraft.client.renderer.RenderPipelines;", "import net.minecraft.client.gui.GuiPipeline;")
+            replace("RenderPipelines.GUI_", "GuiPipeline.")
+        }
     }
 }
 

@@ -120,8 +120,14 @@ public class ModEventsClient {
         //?} else
         //context.pose().pushMatrix();
         crosshairPosePushed = true;
+
+        // 26.4 dropped the delta tracker from the HUD events and carries it on the graphics instead
+        //? if <26.4 {
+        var deltaTracker = event.getPartialTick();
+        //?} else
+        //var deltaTracker = context.deltaTracker();
         EventCallbacksClient.onRenderCrosshair(
-                context, event.getPartialTick(), context.guiWidth(), context.guiHeight());
+                context, deltaTracker, context.guiWidth(), context.guiHeight());
     }
 
     @SubscribeEvent
@@ -138,9 +144,13 @@ public class ModEventsClient {
     @SubscribeEvent
     public static void renderPeppy(RenderGuiEvent.Pre event) {
         var context = event.getGuiGraphics();
+        //? if <26.4 {
+        var deltaTracker = event.getPartialTick();
+        //?} else
+        //var deltaTracker = context.deltaTracker();
         StarFoxUtil.renderPeppy(
                 context,
-                event.getPartialTick().getGameTimeDeltaPartialTick(false),
+                deltaTracker.getGameTimeDeltaPartialTick(false),
                 context.guiWidth(),
                 context.guiHeight());
     }

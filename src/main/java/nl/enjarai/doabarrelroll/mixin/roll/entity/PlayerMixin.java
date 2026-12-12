@@ -1,6 +1,9 @@
 package nl.enjarai.doabarrelroll.mixin.roll.entity;
 
+//? if <26.4 {
 import net.minecraft.Util;
+//?} else
+//import net.minecraft.util.DevUtil;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import org.spongepowered.asm.mixin.Mixin;
@@ -57,7 +60,11 @@ public abstract class PlayerMixin extends LivingEntityMixin {
     @Override
     public void doABarrelRoll$setRoll(float roll) {
         if (!Float.isFinite(roll)) {
+            // 26.4 moved the development helpers out of Util into a class of their own
+            //? if <26.4 {
             Util.logAndPauseIfInIde("Invalid entity rotation: " + roll + ", discarding.");
+            //?} else
+            //DevUtil.logAndPauseIfInIde("Invalid entity rotation: " + roll + ", discarding.");
             return;
         }
         var lastRoll = doABarrelRoll$getRoll();
