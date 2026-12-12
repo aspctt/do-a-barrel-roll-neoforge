@@ -1,6 +1,6 @@
 # <p align="center" style="text-align: center;"><img alt="Banner" src="https://cdn.jsdelivr.net/gh/aspctt/do-a-barrel-roll-neoforge@main/assets/banner.png"></p>
 
-<p align="center" style="text-align: center;"><img alt="Available for" src="https://img.shields.io/badge/Available_for-1.21.1_--_26.3-blue"> <img alt="Requires" src="https://img.shields.io/badge/Requires-Nothing-brightgreen"> <img alt="License" src="https://img.shields.io/badge/License-GPL--3.0--only-red"></p>
+<p align="center" style="text-align: center;"><img alt="Available for" src="https://img.shields.io/badge/Available_for-1.21.1_--_26.4-blue"> <img alt="Requires" src="https://img.shields.io/badge/Requires-Nothing-brightgreen"> <img alt="License" src="https://img.shields.io/badge/License-GPL--3.0--only-red"></p>
 
 <p align="center" style="text-align: center;"><img alt="Available for NeoForge" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/neoforge_vector.svg"> <img alt="Won't support Forge" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/unsupported/forge_vector.svg"></p>
 
@@ -34,7 +34,7 @@ Install the mod on the server as well and players see each other roll. Vanilla c
 
 ### Requirements
 
-Minecraft 1.21.1, 1.21.11, 26.1, 26.2 or 26.3, each with the matching NeoForge. The 26.1 jar covers 26.1, 26.1.1 and 26.1.2. YACL is optional, for the config screen.
+Minecraft 1.21.1, 1.21.11, 26.1, 26.2, 26.3 or 26.4, each with the matching NeoForge. The 26.1 jar covers 26.1, 26.1.1 and 26.1.2. YACL is optional, for the config screen.
 
 ### License
 
