@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- The camera rolls again on 1.21.1 with Figura installed, instead of staying level while wearing an avatar that has a script
+
 ## [3.9.0] - 2026-12-12
 
 ### Added
