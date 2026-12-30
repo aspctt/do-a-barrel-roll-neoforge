@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.9.2] - 2026-12-31
+
 ### Changed
 
 - The 26.4 jar needs Minecraft 26.4.1 and NeoForge 26.4.1.4-beta or newer. On Minecraft 26.4, stay on 3.9.1
@@ -108,7 +110,8 @@ First release of the native NeoForge port, forked from Do a Barrel Roll 3.7.3.
 - Fabric API, Forgified Fabric API, CICADA, Mod Menu and the Fabric permissions API, with nothing in their place
 - Controller support, since upstream's Controlify integration is a Fabric entrypoint and was already missing from its NeoForge build
 
-[Unreleased]: https://github.com/aspctt/do-a-barrel-roll-neoforge/compare/3.9.1...HEAD
+[Unreleased]: https://github.com/aspctt/do-a-barrel-roll-neoforge/compare/3.9.2...HEAD
+[3.9.2]: https://github.com/aspctt/do-a-barrel-roll-neoforge/compare/3.9.1...3.9.2
 [3.9.1]: https://github.com/aspctt/do-a-barrel-roll-neoforge/compare/3.9.0...3.9.1
 [3.9.0]: https://github.com/aspctt/do-a-barrel-roll-neoforge/compare/3.8.2...3.9.0
 [3.8.2]: https://github.com/aspctt/do-a-barrel-roll-neoforge/compare/3.8.1...3.8.2
