@@ -6,6 +6,8 @@ import net.minecraft.world.entity.player.Player;
 /*import net.minecraft.server.permissions.Permission;
 import net.minecraft.server.permissions.PermissionLevel;
 *///?}
+//? if >=26.4
+//import net.minecraft.server.permissions.PermissionSetSupplier;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.server.permission.PermissionAPI;
@@ -71,11 +73,28 @@ public class ModPermissions {
         //return player.permissions().hasPermission(new Permission.HasCommandLevel(PermissionLevel.byId(level)));
     }
 
-    private static boolean defaultResolve(@Nullable ServerPlayer player, UUID playerUUID, PermissionDynamicContext<?>... context) {
-        if (player != null) {
+    //? if >=26.4 {
+    /*private static boolean hasLevel(PermissionSetSupplier target, int level) {
+        return target.permissions().hasPermission(new Permission.HasCommandLevel(PermissionLevel.byId(level)));
+    }
+    *///?}
+
+    /**
+     * The operator check NeoForge falls back to when no permission handler decides the node.
+     *
+     * <p>From 26.4.1.4 it hands over whatever holds the permissions rather than the player. That can be
+     * a command source with no player behind it, so only the permissions themselves are read.
+     */
+    private static boolean defaultResolve(
+            //? if <26.4 {
+            @Nullable ServerPlayer target,
+            //?} else
+            //@Nullable PermissionSetSupplier target,
+            @Nullable UUID playerUUID, PermissionDynamicContext<?>... context) {
+        if (target != null) {
             for (var key : context) {
                 if (key.getDynamic() == DEFAULT_PERMISSION_LEVEL_CONTEXT) {
-                    return hasLevel(player, (int) key.getValue());
+                    return hasLevel(target, (int) key.getValue());
                 }
             }
         }

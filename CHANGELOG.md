@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The 26.4 jar needs Minecraft 26.4.1 and NeoForge 26.4.1.4-beta or newer. On Minecraft 26.4, stay on 3.9.1
+
+### Fixed
+
+- Joining a world no longer crashes on NeoForge 26.4.1.4-beta or newer
+
 ## [3.9.1] - 2026-12-28
 
 ### Fixed

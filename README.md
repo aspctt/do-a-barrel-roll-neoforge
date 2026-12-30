@@ -62,7 +62,7 @@ Drop the jar for your Minecraft version into your `mods` folder. Nothing else is
 | 26.1, 26.1.1, 26.1.2 | 26.1.0.19-beta or newer | 3.9.5 or newer |
 | 26.2 | 26.2.0.76 or newer | 3.9.5 or newer |
 | 26.3 | 26.3.0.12-beta or newer | 3.9.7 or newer |
-| 26.4 | 26.4.0.21-beta or newer | 3.9.12 or newer |
+| 26.4.1 | 26.4.1.4-beta or newer | 3.9.12 or newer |
 
 The 26.1 jar covers 26.1, 26.1.1 and 26.1.2.
 

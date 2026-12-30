@@ -34,7 +34,7 @@ Install the mod on the server as well and players see each other roll. Vanilla c
 
 ### Requirements
 
-Minecraft 1.21.1, 1.21.11, 26.1, 26.2, 26.3 or 26.4, each with the matching NeoForge. The 26.1 jar covers 26.1, 26.1.1 and 26.1.2. YACL is optional, for the config screen.
+Minecraft 1.21.1, 1.21.11, 26.1, 26.2, 26.3 or 26.4.1, each with the matching NeoForge. The 26.1 jar covers 26.1, 26.1.1 and 26.1.2. YACL is optional, for the config screen.
 
 ### License
 
